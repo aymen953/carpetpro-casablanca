@@ -1,0 +1,5 @@
+/admin.html
+  X-Robots-Tag: noindex, nofollow
+
+/.netlify/functions/*
+  Cache-Control: no-store
